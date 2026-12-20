@@ -1,87 +1,62 @@
-Verilog RTL Design Practice (HDLBits)
+# Verilog HDLBits Solutions 🚀
 
-My solutions to digital logic and RTL design problems from HDLBits, built as part of my preparation for core hardware and VLSI internships.
+![Verilog](https://img.shields.io/badge/Language-Verilog%20HDL-blue)
+![Focus](https://img.shields.io/badge/Focus-ASIC%20%26%20RTL%20Design-success)
+![Progress](https://img.shields.io/badge/HDLBits%20Progress-19%20Solved-orange)
 
-🎯 Design Philosophy
+A structured collection of my **synthesizable Verilog HDL** solutions from [HDLBits](https://hdlbits.01xz.net/), maintained as part of my roadmap toward **ASIC Design & Verification**. Every module is written with clean, hardware-first thinking alongside my study of *Hardware Modeling using Verilog* (Prof. Indranil Sengupta, IIT Kharagpur).
 
-• Hardware-First Thinking: Every Verilog module (wire, assign, gates, buses, and flip-flops) is written as a description of physical digital hardware rather than sequential software.
-• Synthesis-Ready RTL: Clean port declarations, explicit internal wire routing, and strict adherence to synthesizable Verilog constructs.
-• Verified Designs: Every solution is validated against HDLBits' exhaustive testbenches and timing diagrams before being committed.
+---
 
-📊 Progress Tracker
+## 📊 Progress Tracker
 
-• [x] Getting Started (2 / 2 uploaded)
-• [x] Verilog Language — Basics (8 / 8 uploaded)
-• [x] Verilog Language — Vectors (9 / 9 uploaded)
-• [ ] Verilog Language — Modules: Hierarchy (In Progress)
-• [ ] Verilog Language — Procedures & More Verilog Features
-• [ ] Combinational Logic (Gates, Multiplexers, Arithmetic Circuits)
-• [ ] Sequential Logic (Latches, Flip-Flops, Counters, FSMs)
+| # | Section | Status | Problems | Key Concepts Covered |
+| :-: | :--- | :---: | :---: | :--- |
+| 1 | **Getting Started & Verilog Basics** | ✅ Completed | `01`–`10` (10) | Wires, continuous assignments (`assign`), basic logic gates, 7458 chip |
+| 2 | **Vectors** | ✅ Completed | `11`–`19` (9) | Bit-slicing, part-select, concatenation (`{}`), replication, bitwise vs. logical operators |
+| 3 | **Modules: Hierarchy** | ⏳ Next Up | — | Sub-module instantiation, port mapping by name/position |
+| 4 | **Procedures** | 🔜 Planned | — | `always` blocks, blocking (`=`) vs. non-blocking (`<=`), latch avoidance |
+| 5 | **More Verilog Features** | 🔜 Planned | — | Ternary operator, reduction operators, `generate` loops |
+| 6 | **Combinational Logic** | 🔜 Planned | — | Muxes, adders, arithmetic circuits, K-maps |
+| 7 | **Sequential Logic** | 🔜 Planned | — | Flip-flops, counters, shift registers, Finite State Machines (FSMs) |
 
-📂 Uploaded Solutions
+> **Total Solved:** `19` problems *(Last Updated: December 20, 2026)*
 
+---
 
-1. Getting Started
+## 🗂️ Files in This Repository
 
+### Getting Started & Verilog Basics (`01`–`10`)
+- `01_getting_started.v` — Output logic 1
+- `02_output_zero.v` — Output logic 0
+- `03_simple_wire.v` — Simple wire connection
+- `04_four_wire.v` — Multi-wire connections
+- `05_not_gate.v` — NOT gate
+- `06_and_gate.v` — AND gate
+- `07_nor_gate.v` — NOR gate
+- `08_xnor_gate.v` — XNOR gate
+- `09_declaring_wires.v` — Internal wire declarations
+- `10_7458_chip.v` — 7458 IC combinational logic
 
-#	Problem Name	File	Hardware Description
-01
-	Getting Started	01_getting_started.v	Constant logic HIGH (1'b1) tie-off (VDD)
-02
-	Output Zero	02_output_zero.v	Constant logic LOW (1'b0) tie-off (GND)
+### Vectors (`11`–`19`)
+- `11_vector0.v` — Vector basics & bit-slicing
+- `12_vector1.v` — Half-word splitting (`[15:8]`, `[7:0]`)
+- `13_vector2.v` — Byte reversal (endianness)
+- `14_vector_gates.v` — Bitwise vs. logical OR & NOT
+- `15_gates4.v` — 4-input AND, OR, XOR reduction
+- `16_vector3.v` — Vector concatenation (`{}`)
+- `17_vectorr.v` — 8-bit vector reversal
+- `18_vector4.v` — Sign-extension using replication
+- `19_vector5.v` — All-pairs equality comparison using replication & XNOR
 
-1. Getting StartedExport to Sheets
+---
 
-2. Verilog Language — Basics
+## 🛠️ Weekly Workflow
+- **Fridays:** Batch upload solved HDLBits Verilog modules & NPTEL RTL practice code.
+- **Sundays:** Batch upload C++ / Java / DSA problem-solving reps.
 
+---
 
-#	Problem Name	File	Hardware Description
-03
-	Simple Wire	03_simple_wire.v	Direct continuous wire routing (assign out = in)
-04
-	Four Wires	04_four_wire.v	Parallel point-to-point interconnect routing
-05
-	Inverter	05_not_gate.v	Bitwise NOT gate (~in)
-06
-	AND Gate	06_and_gate.v	2-input bitwise AND gate (a & b)
-07
-	NOR Gate	07_nor_gate.v	2-input bitwise NOR gate (~(a | b))
-08
-	XNOR Gate	08_xnor_gate.v	2-input bitwise XNOR equivalence gate (~(a ^ b))
-09
-	Declaring Wires	09_declaring _wires.v	Multi-stage AND-OR-NOT netlist using internal wire declarations
-10
-	7458 Chip	10_7458_chip.v	Behavioral/structural model of the 74LS58 Dual AND-OR IC
-
-2. Verilog Language — BasicsExport to Sheets
-
-3. Verilog Language — Vectors
-
-
-#	Problem Name	File	Hardware Description
-11
-	Vectors	11_vector0.v	Multi-bit bus declaration ([2:0]) and individual bit slicing
-12
-	Vectors in More Detail	12_vector1.v	16-bit half-word splitting into upper and lower byte buses ([15:8], [7:0])
-13
-	Vector Part Select	13_vector2.v	32-bit byte-order reversal (endianness swap) using part-selects and concatenation
-14
-	Bitwise Operators	14_vector_gates.v	Bitwise OR (|) vs. logical OR (||) and multi-bit bus inversion
-15
-	Four-Input Gates	15_gates4.v	Unary reduction operators (&, |, ^) for wide multi-input logic gates
-16
-	Vector Concatenation Operator	16_vector3.v	Bus packing and splitting using the {} concatenation operator
-17
-	Vector Reversal 1	17_vectorr.v	Bit-order reversal of an 8-bit bus
-18
-	Replication Operator	18_vector4.v	Sign-extension of an 8-bit signed value to 32 bits ({{24{in}}, in})
-19
-	More Replication	19_vector5.v	Pairwise 25-bit XNOR equality comparator array using replication and concatenation
-
-3. Verilog Language — VectorsExport to Sheets
-
-🛠️ Tools & Skills
-
-• Language: Verilog HDL (IEEE 1364)
-• Concepts: Combinational & Sequential Logic, RTL Coding, Timing Diagram Verification
-• Simulator: HDLBits Online Verification Environment
+## 📫 Connect
+- **GitHub:** [@BARATH-B-ECE](https://github.com/BARATH-B-ECE)
+- **Domain:** Electronics & Communication Engineering | Digital Design | RTL & ASIC Verification
