@@ -51,12 +51,6 @@ A structured collection of my **synthesizable Verilog HDL** solutions from [HDLB
 
 ---
 
-## 🛠️ Weekly Workflow
-- **Fridays:** Batch upload solved HDLBits Verilog modules & NPTEL RTL practice code.
-- **Sundays:** Batch upload C++ / Java / DSA problem-solving reps.
-
----
-
 ## 📫 Connect
 - **GitHub:** [@BARATH-B-ECE](https://github.com/BARATH-B-ECE)
 - **Domain:** Electronics & Communication Engineering | Digital Design | RTL & ASIC Verification
